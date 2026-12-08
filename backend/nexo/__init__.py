@@ -1,0 +1,1 @@
+"""Nexo modular CRM backend."""

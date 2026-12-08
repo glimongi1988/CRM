@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>LIMZA GROUP — Nexo</title>
+  <link rel="stylesheet" href="/assets/css/app.css">
+  <script type="module" src="/assets/js/app.js"></script>
+</head>
+<body>
+  <main id="loginView" class="login-layout">
+    <section class="login-brand">
+      <a class="brand-mark" href="/" aria-label="Nexo inicio">
+        <span class="brand-icon">N</span><span>Nexo</span>
+      </a>
+      <div class="login-pitch">
+        <span class="eyebrow">LIMZA GROUP, C.A.</span>
+        <h1>Tu operación,<br>conectada.</h1>
+        <p>Un espacio de trabajo multiempresa con permisos claros y módulos que crecen contigo.</p>
+      </div>
+      <span class="login-rif">RIF J-503931205</span>
+    </section>
+    <section class="login-panel">
+      <form id="loginForm" class="login-card">
+        <div class="brand-mark mobile-brand"><span class="brand-icon">N</span><span>Nexo</span></div>
+        <span class="eyebrow">Acceso seguro</span>
+        <h2>Iniciar sesión</h2>
+        <p class="muted">Ingresa tus credenciales y el RIF de la empresa.</p>
+        <label class="field"><span>Correo electrónico</span><input name="email" type="email" autocomplete="username" value="glimongi@gmail.com" required></label>
+        <label class="field"><span>RIF de la empresa</span><input name="company_rif" autocomplete="organization" value="J-503931205" required></label>
+        <label class="field"><span>Contraseña</span><input name="password" type="password" autocomplete="current-password" required></label>
+        <p id="loginError" class="form-error" role="alert" aria-live="polite"></p>
+        <button class="button button-primary button-wide" type="submit">Entrar al espacio <span aria-hidden="true">→</span></button>
+        <p class="login-footnote">Si es la primera vez, inicializa el administrador con el comando seguro de bootstrap. No hay contraseñas predeterminadas en el código.</p>
+      </form>
+    </section>
+  </main>
+
+  <div id="appShell" class="app-shell is-hidden">
+    <aside id="sidebar" class="sidebar">
+      <a class="brand-mark sidebar-brand" href="/" aria-label="Nexo">
+        <span class="brand-icon">N</span><span>Nexo</span>
+      </a>
+      <button id="companySwitcher" class="company-switcher" type="button" aria-label="Cambiar empresa">
+        <span id="companyAvatar" class="company-avatar">L</span>
+        <span class="company-copy"><strong id="companyName">LIMZA GROUP, C.A.</strong><small id="companyRif">J-503931205</small></span>
+        <span class="switcher-chevron" aria-hidden="true">⌄</span>
+      </button>
+      <p class="nav-caption">EMPRESA</p>
+      <nav id="mainNav" class="main-nav" aria-label="Módulos"></nav>
+      <div class="sidebar-bottom">
+        <div class="user-summary">
+          <span id="userAvatar" class="user-avatar">L</span>
+          <span class="user-copy"><strong id="userName">Usuario</strong><small id="userEmail"></small></span>
+        </div>
+        <button id="logoutButton" class="button button-quiet button-wide" type="button">Cerrar sesión</button>
+      </div>
+    </aside>
+    <main class="main-panel">
+      <header class="topbar">
+        <button id="menuToggle" class="icon-button mobile-only" type="button" aria-label="Abrir navegación">☰</button>
+        <div><span id="topCompanyName" class="eyebrow">LIMZA GROUP</span><h1 id="pageTitle">Resumen</h1></div>
+        <span id="masterBadge" class="role-badge is-hidden">ADMINISTRADOR MAESTRO</span>
+      </header>
+      <section id="pageContent" class="page-content" tabindex="-1"></section>
+    </main>
+  </div>
+
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast is-hidden" role="status" aria-live="polite"></div>
+</body>
+</html>
